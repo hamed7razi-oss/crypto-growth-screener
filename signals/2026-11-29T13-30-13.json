@@ -1,0 +1,77 @@
+[
+  {
+    "symbol": "ICNT",
+    "coin_id": "impossible-cloud-network-token",
+    "name": "Impossible Cloud Network Token",
+    "score": 73,
+    "price": 0.314516,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (59)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.3%)"
+    ],
+    "rsi": 59.0,
+    "alpha_vs_btc": 11.29
+  },
+  {
+    "symbol": "ARX",
+    "coin_id": "arcium",
+    "name": "Arcium",
+    "score": 73,
+    "price": 0.169268,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (61)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +15.6%)"
+    ],
+    "rsi": 60.9,
+    "alpha_vs_btc": 15.56
+  },
+  {
+    "symbol": "TAG",
+    "coin_id": "tagger",
+    "name": "TAGGER",
+    "score": 62,
+    "price": 0.00069718,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (76)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +46.2%)"
+    ],
+    "rsi": 76.2,
+    "alpha_vs_btc": 46.21
+  },
+  {
+    "symbol": "ELSA",
+    "coin_id": "elsa",
+    "name": "HeyElsa",
+    "score": 62,
+    "price": 0.121626,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (72)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +27.2%)"
+    ],
+    "rsi": 72.3,
+    "alpha_vs_btc": 27.17
+  },
+  {
+    "symbol": "SENT",
+    "coin_id": "sentient",
+    "name": "Sentient",
+    "score": 61,
+    "price": 0.02559843,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (66)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.0%)"
+    ],
+    "rsi": 65.7,
+    "alpha_vs_btc": 9.95
+  }
+]
