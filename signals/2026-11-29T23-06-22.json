@@ -1,0 +1,157 @@
+[
+  {
+    "symbol": "KNTQ",
+    "coin_id": "kinetiq",
+    "name": "Kinetiq",
+    "score": 93,
+    "price": 0.244307,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (61)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +26.2%)"
+    ],
+    "rsi": 61.3,
+    "alpha_vs_btc": 26.18
+  },
+  {
+    "symbol": "PUMP",
+    "coin_id": "pump-fun",
+    "name": "Pump.fun",
+    "score": 88,
+    "price": 0.00260068,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (52)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +4.9%)"
+    ],
+    "rsi": 52.1,
+    "alpha_vs_btc": 4.94
+  },
+  {
+    "symbol": "IDOL",
+    "coin_id": "meet48",
+    "name": "MEET48",
+    "score": 82,
+    "price": 0.02340424,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (81)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +19.3%)"
+    ],
+    "rsi": 81.2,
+    "alpha_vs_btc": 19.3
+  },
+  {
+    "symbol": "CASHCAT",
+    "coin_id": "cash-cat",
+    "name": "Cash Cat",
+    "score": 80,
+    "price": 0.04845329,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (61)",
+      "کراس صعودی MACD",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +19.0%)"
+    ],
+    "rsi": 61.5,
+    "alpha_vs_btc": 18.98
+  },
+  {
+    "symbol": "RITUAL",
+    "coin_id": "ritual",
+    "name": "Ritual",
+    "score": 80,
+    "price": 0.02436273,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (50)",
+      "کراس صعودی MACD",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +17.8%)"
+    ],
+    "rsi": 50.1,
+    "alpha_vs_btc": 17.77
+  },
+  {
+    "symbol": "ICNT",
+    "coin_id": "impossible-cloud-network-token",
+    "name": "Impossible Cloud Network Token",
+    "score": 73,
+    "price": 0.341945,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (60)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +29.9%)"
+    ],
+    "rsi": 60.0,
+    "alpha_vs_btc": 29.86
+  },
+  {
+    "symbol": "SOXLB",
+    "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+    "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+    "score": 70,
+    "price": 37.67,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (75)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.6%)"
+    ],
+    "rsi": 75.2,
+    "alpha_vs_btc": 7.59
+  },
+  {
+    "symbol": "SKHYB",
+    "coin_id": "sk-hynix-bstocks-tokenized-stock",
+    "name": "SK Hynix (bStocks Tokenized Stock)",
+    "score": 70,
+    "price": 123.46,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (88)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +4.3%)"
+    ],
+    "rsi": 88.2,
+    "alpha_vs_btc": 4.3
+  },
+  {
+    "symbol": "RIF",
+    "coin_id": "rif-token",
+    "name": "Rootstock Infrastructure Framework",
+    "score": 66,
+    "price": 0.03546773,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در حال خروج از منطقه خنثی (42)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +14.6%)"
+    ],
+    "rsi": 42.2,
+    "alpha_vs_btc": 14.64
+  },
+  {
+    "symbol": "ESP",
+    "coin_id": "espresso",
+    "name": "Espresso",
+    "score": 61,
+    "price": 0.071445,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (59)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.0%)"
+    ],
+    "rsi": 59.5,
+    "alpha_vs_btc": 9.04
+  }
+]
