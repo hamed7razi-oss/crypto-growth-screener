@@ -1,0 +1,153 @@
+[
+  {
+    "symbol": "TFUEL",
+    "coin_id": "theta-fuel",
+    "name": "Theta Fuel",
+    "score": 82,
+    "price": 0.00757864,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (90)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +31.0%)"
+    ],
+    "rsi": 89.8,
+    "alpha_vs_btc": 31.02
+  },
+  {
+    "symbol": "ENA",
+    "coin_id": "ethena",
+    "name": "Ethena",
+    "score": 80,
+    "price": 0.101852,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (60)",
+      "کراس صعودی MACD",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.5%)"
+    ],
+    "rsi": 59.7,
+    "alpha_vs_btc": 10.49
+  },
+  {
+    "symbol": "CASHCAT",
+    "coin_id": "cash-cat",
+    "name": "Cash Cat",
+    "score": 80,
+    "price": 0.055895,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (55)",
+      "کراس صعودی MACD",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.9%)"
+    ],
+    "rsi": 55.4,
+    "alpha_vs_btc": 9.88
+  },
+  {
+    "symbol": "MARSCOIN",
+    "coin_id": "marscoin-4",
+    "name": "MarsCoin",
+    "score": 73,
+    "price": 0.04182589,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (63)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +15.7%)"
+    ],
+    "rsi": 62.8,
+    "alpha_vs_btc": 15.69
+  },
+  {
+    "symbol": "WIN",
+    "coin_id": "wink",
+    "name": "WINkLink",
+    "score": 70,
+    "price": 5.947e-05,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (81)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.5%)"
+    ],
+    "rsi": 80.6,
+    "alpha_vs_btc": 7.47
+  },
+  {
+    "symbol": "SOXLB",
+    "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+    "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+    "score": 66,
+    "price": 34.13,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در حال خروج از منطقه خنثی (49)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +13.4%)"
+    ],
+    "rsi": 48.9,
+    "alpha_vs_btc": 13.4
+  },
+  {
+    "symbol": "PONS",
+    "coin_id": "pons",
+    "name": "Pons",
+    "score": 65,
+    "price": 0.138137,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (52)",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +25.9%)"
+    ],
+    "rsi": 52.2,
+    "alpha_vs_btc": 25.95
+  },
+  {
+    "symbol": "PEARL",
+    "coin_id": "pearl-2",
+    "name": "Pearl",
+    "score": 62,
+    "price": 1.6,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (86)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.1%)"
+    ],
+    "rsi": 86.2,
+    "alpha_vs_btc": 9.13
+  },
+  {
+    "symbol": "SENT",
+    "coin_id": "sentient",
+    "name": "Sentient",
+    "score": 61,
+    "price": 0.02567684,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (61)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.5%)"
+    ],
+    "rsi": 60.8,
+    "alpha_vs_btc": 8.45
+  },
+  {
+    "symbol": "COMP",
+    "coin_id": "compound-governance-token",
+    "name": "Compound",
+    "score": 61,
+    "price": 11.67,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (62)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.8%)"
+    ],
+    "rsi": 61.7,
+    "alpha_vs_btc": 7.79
+  }
+]
