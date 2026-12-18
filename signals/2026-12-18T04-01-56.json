@@ -1,0 +1,153 @@
+[
+  {
+    "symbol": "IO",
+    "coin_id": "io",
+    "name": "io.net",
+    "score": 81,
+    "price": 0.071999,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (62)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +4.3%)"
+    ],
+    "rsi": 62.1,
+    "alpha_vs_btc": 4.26
+  },
+  {
+    "symbol": "WLD",
+    "coin_id": "worldcoin-wld",
+    "name": "Worldcoin",
+    "score": 73,
+    "price": 0.227439,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (67)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +13.0%)"
+    ],
+    "rsi": 67.4,
+    "alpha_vs_btc": 13.05
+  },
+  {
+    "symbol": "MON",
+    "coin_id": "monad",
+    "name": "Monad",
+    "score": 73,
+    "price": 0.00807279,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (54)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.6%)"
+    ],
+    "rsi": 54.1,
+    "alpha_vs_btc": 8.59
+  },
+  {
+    "symbol": "MET",
+    "coin_id": "meteora",
+    "name": "Meteora",
+    "score": 73,
+    "price": 0.157227,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (56)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.3%)"
+    ],
+    "rsi": 56.3,
+    "alpha_vs_btc": 8.28
+  },
+  {
+    "symbol": "EIGEN",
+    "coin_id": "eigenlayer",
+    "name": "EigenCloud (prev. EigenLayer)",
+    "score": 73,
+    "price": 0.07349,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (69)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.9%)"
+    ],
+    "rsi": 68.5,
+    "alpha_vs_btc": 8.88
+  },
+  {
+    "symbol": "O",
+    "coin_id": "o1-exchange",
+    "name": "o1.exchange",
+    "score": 65,
+    "price": 1.16,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (57)",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.0%)"
+    ],
+    "rsi": 56.7,
+    "alpha_vs_btc": 8.04
+  },
+  {
+    "symbol": "WIN",
+    "coin_id": "wink",
+    "name": "WINkLink",
+    "score": 65,
+    "price": 6.333e-05,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (72)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.2%)"
+    ],
+    "rsi": 72.1,
+    "alpha_vs_btc": 2.19
+  },
+  {
+    "symbol": "EGLD",
+    "coin_id": "elrond-erd-2",
+    "name": "MultiversX",
+    "score": 62,
+    "price": 2.32,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (89)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +30.2%)"
+    ],
+    "rsi": 89.2,
+    "alpha_vs_btc": 30.24
+  },
+  {
+    "symbol": "INIT",
+    "coin_id": "initia",
+    "name": "Initia",
+    "score": 62,
+    "price": 0.238399,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (83)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +48.9%)"
+    ],
+    "rsi": 83.4,
+    "alpha_vs_btc": 48.93
+  },
+  {
+    "symbol": "SOXLB",
+    "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+    "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+    "score": 62,
+    "price": 41.36,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (76)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.8%)"
+    ],
+    "rsi": 76.2,
+    "alpha_vs_btc": 12.79
+  }
+]
