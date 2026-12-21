@@ -1,0 +1,64 @@
+[
+  {
+    "symbol": "EDGE",
+    "coin_id": "edgex",
+    "name": "edgeX",
+    "score": 82,
+    "price": 0.22234,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (74)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.6%)"
+    ],
+    "rsi": 73.8,
+    "alpha_vs_btc": 10.58
+  },
+  {
+    "symbol": "STRCON",
+    "coin_id": "strategy-stretch-preferred-ondo-tokenized",
+    "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+    "score": 76,
+    "price": 105.06,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (60)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.9%)"
+    ],
+    "rsi": 60.0,
+    "alpha_vs_btc": 5.94
+  },
+  {
+    "symbol": "ARX",
+    "coin_id": "arcium",
+    "name": "Arcium",
+    "score": 73,
+    "price": 0.22446,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (57)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.3%)"
+    ],
+    "rsi": 57.3,
+    "alpha_vs_btc": 12.26
+  },
+  {
+    "symbol": "TAG",
+    "coin_id": "tagger",
+    "name": "TAGGER",
+    "score": 56,
+    "price": 0.00069244,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (54)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +6.8%)"
+    ],
+    "rsi": 54.1,
+    "alpha_vs_btc": 6.82
+  }
+]
