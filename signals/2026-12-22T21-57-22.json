@@ -1,0 +1,76 @@
+[
+  {
+    "symbol": "ACU",
+    "coin_id": "acurast",
+    "name": "Acurast",
+    "score": 73,
+    "price": 0.083314,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (59)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.4%)"
+    ],
+    "rsi": 58.7,
+    "alpha_vs_btc": 8.37
+  },
+  {
+    "symbol": "VR",
+    "coin_id": "victoria-vr",
+    "name": "Victoria VR",
+    "score": 73,
+    "price": 0.00199461,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (60)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.6%)"
+    ],
+    "rsi": 60.4,
+    "alpha_vs_btc": 12.63
+  },
+  {
+    "symbol": "RSOXS",
+    "coin_id": "direxion-daily-semiconductor-bear-3x-shares-etf-rstock",
+    "name": "Direxion Daily Semi Bear 3X ETF Tokenized Stock (Reality)",
+    "score": 62,
+    "price": 37.59,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (73)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.5%)"
+    ],
+    "rsi": 73.1,
+    "alpha_vs_btc": 10.46
+  },
+  {
+    "symbol": "GENIUS",
+    "coin_id": "genius-3",
+    "name": "Genius",
+    "score": 54,
+    "price": 0.226233,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در حال خروج از منطقه خنثی (46)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.3%)"
+    ],
+    "rsi": 46.0,
+    "alpha_vs_btc": 5.27
+  },
+  {
+    "symbol": "COW",
+    "coin_id": "cow-protocol",
+    "name": "CoW Protocol",
+    "score": 53,
+    "price": 0.105742,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (59)",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.0%)"
+    ],
+    "rsi": 58.6,
+    "alpha_vs_btc": 5.04
+  }
+]
