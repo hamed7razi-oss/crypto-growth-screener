@@ -1,0 +1,137 @@
+[
+  {
+    "symbol": "POWER",
+    "coin_id": "power-protocol",
+    "name": "Power Protocol",
+    "score": 73,
+    "price": 0.153661,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (65)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +15.8%)"
+    ],
+    "rsi": 64.6,
+    "alpha_vs_btc": 15.79
+  },
+  {
+    "symbol": "RSOXS",
+    "coin_id": "direxion-daily-semiconductor-bear-3x-shares-etf-rstock",
+    "name": "Direxion Daily Semi Bear 3X ETF Tokenized Stock (Reality)",
+    "score": 70,
+    "price": 39.75,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (75)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +13.6%)"
+    ],
+    "rsi": 75.1,
+    "alpha_vs_btc": 13.59
+  },
+  {
+    "symbol": "ALGO",
+    "coin_id": "algorand",
+    "name": "Algorand",
+    "score": 68,
+    "price": 0.10893,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (52)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.2%)"
+    ],
+    "rsi": 52.4,
+    "alpha_vs_btc": 7.16
+  },
+  {
+    "symbol": "APEPE",
+    "coin_id": "ape-and-pepe",
+    "name": "Ape and Pepe",
+    "score": 61,
+    "price": 1.84e-06,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (69)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.0%)"
+    ],
+    "rsi": 69.1,
+    "alpha_vs_btc": 4.96
+  },
+  {
+    "symbol": "MON",
+    "coin_id": "monad",
+    "name": "Monad",
+    "score": 61,
+    "price": 0.00811137,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در حال خروج از منطقه خنثی (48)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +3.8%)"
+    ],
+    "rsi": 47.6,
+    "alpha_vs_btc": 3.82
+  },
+  {
+    "symbol": "SYRUP",
+    "coin_id": "syrup",
+    "name": "Maple Finance",
+    "score": 61,
+    "price": 0.065941,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (52)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +3.3%)"
+    ],
+    "rsi": 51.7,
+    "alpha_vs_btc": 3.32
+  },
+  {
+    "symbol": "FORM",
+    "coin_id": "four",
+    "name": "Four",
+    "score": 61,
+    "price": 0.121068,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (50)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.3%)"
+    ],
+    "rsi": 50.3,
+    "alpha_vs_btc": 2.33
+  },
+  {
+    "symbol": "OPG",
+    "coin_id": "opengradient",
+    "name": "OpenGradient",
+    "score": 56,
+    "price": 0.160172,
+    "reasons": [
+      "مومنتوم صعودی ضعیف",
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (59)",
+      "هیستوگرام MACD مثبت"
+    ],
+    "rsi": 59.0,
+    "alpha_vs_btc": -0.14
+  },
+  {
+    "symbol": "LISTA",
+    "coin_id": "lista",
+    "name": "Lista DAO",
+    "score": 55,
+    "price": 0.101674,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (69)",
+      "کراس صعودی MACD"
+    ],
+    "rsi": 69.4,
+    "alpha_vs_btc": 1.06
+  }
+]
