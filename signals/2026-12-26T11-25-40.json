@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "NEET",
+    "coin_id": "neet",
+    "name": "Not in Employment, Education, or Training",
+    "score": 82,
+    "price": 0.03479245,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (76)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +14.8%)"
+    ],
+    "rsi": 75.8,
+    "alpha_vs_btc": 14.79
+  },
+  {
+    "symbol": "SKYAI",
+    "coin_id": "skyai",
+    "name": "SkyAI",
+    "score": 65,
+    "price": 0.100678,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (52)",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.4%)"
+    ],
+    "rsi": 52.0,
+    "alpha_vs_btc": 8.4
+  },
+  {
+    "symbol": "T",
+    "coin_id": "threshold-network-token",
+    "name": "Threshold Network",
+    "score": 50,
+    "price": 0.00373922,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (78)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.6%)"
+    ],
+    "rsi": 78.2,
+    "alpha_vs_btc": 7.56
+  }
+]
